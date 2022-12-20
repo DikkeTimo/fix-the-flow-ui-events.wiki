@@ -2,6 +2,7 @@ Dit zijn de tien interacties:
 
 
 ***
+<img width="50%" src="https://user-images.githubusercontent.com/62908209/208638225-23fa914f-d306-4c87-aad7-0bb43a43b0f8.jpeg">
 
 
 <img src="https://user-images.githubusercontent.com/62908209/207629489-aae2e7b3-e7cb-4767-9554-85c3ef15aa5e.jpeg">
